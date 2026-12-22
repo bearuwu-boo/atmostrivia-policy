@@ -1,2 +1,1 @@
-# Replace with your live Google AdSense publisher authorization line:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-2661579140956036, DIRECT, f08c47fec0942fa0
